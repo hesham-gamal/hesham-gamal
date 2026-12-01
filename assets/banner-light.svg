@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" role="img" aria-label="Hesham Gamal — Senior Software Engineer · Angular · React · Node.js · AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef4ff"/></linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.6"><stop offset="0" stop-color="#2563eb" stop-opacity="0.16"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#0b1f4d"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0f172a" stroke-opacity="0.05"/></pattern>
+  </defs>
+  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1280" height="6" rx="3" fill="#2563eb"/>
+  <!-- HG monogram -->
+  <g transform="translate(72 84) scale(2.4)">
+    <rect width="64" height="64" rx="16" fill="url(#hg)"/>
+    <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19v26M24 19v26M12 32h12"/><path d="M49.81 24.6A11.5 11.5 0 1 0 52.5 32H42.5"/>
+    </g>
+    <circle cx="52.5" cy="18.5" r="2.5" fill="#38bdf8"/>
+  </g>
+  <text x="300" y="102" font-size="17" font-weight="700" letter-spacing="2.5" fill="#2563eb">SENIOR SOFTWARE ENGINEER</text>
+  <text x="298" y="162" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#0b1324">Hesham Gamal</text>
+  <text x="300" y="204" font-size="21" fill="#44506a">Enterprise platforms for government &amp; banking · AI-powered products</text>
+  <g transform="translate(300 232)">
+    <rect width="100" height="34" rx="17" fill="#ffffff" stroke="#d3dbe7"/>
+    <circle cx="17" cy="17" r="5" fill="#dd0031"/>
+    <text x="30" y="22.5" font-size="15" font-weight="600" fill="#0b1324">Angular</text>
+  </g>
+  <g transform="translate(410 232)">
+    <rect width="82" height="34" rx="17" fill="#ffffff" stroke="#d3dbe7"/>
+    <circle cx="17" cy="17" r="5" fill="#0284c7"/>
+    <text x="30" y="22.5" font-size="15" font-weight="600" fill="#0b1324">React</text>
+  </g>
+  <g transform="translate(502 232)">
+    <rect width="100" height="34" rx="17" fill="#ffffff" stroke="#d3dbe7"/>
+    <circle cx="17" cy="17" r="5" fill="#3c873a"/>
+    <text x="30" y="22.5" font-size="15" font-weight="600" fill="#0b1324">Node.js</text>
+  </g>
+  <g transform="translate(613 232)">
+    <rect width="128" height="34" rx="17" fill="#ffffff" stroke="#d3dbe7"/>
+    <circle cx="17" cy="17" r="5" fill="#3178c6"/>
+    <text x="30" y="22.5" font-size="15" font-weight="600" fill="#0b1324">TypeScript</text>
+  </g>
+  <g transform="translate(751 232)">
+    <rect width="110" height="34" rx="17" fill="#ffffff" stroke="#d3dbe7"/>
+    <circle cx="17" cy="17" r="5" fill="#7c3aed"/>
+    <text x="30" y="22.5" font-size="15" font-weight="600" fill="#0b1324">AI · RAG</text>
+  </g>
+  <text x="1208" y="292" font-size="15" font-weight="600" text-anchor="end" fill="#44506a">hesham-gamal.com</text>
+</svg>
