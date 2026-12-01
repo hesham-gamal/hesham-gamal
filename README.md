@@ -35,6 +35,9 @@ Most of my work is for clients and lives in private repositories — case studie
 | | |
 |---|---|
 | **[hesham-gamal.com](https://github.com/hesham-gamal/hesham-gamal.com)** | My portfolio — hand-built HTML, CSS and vanilla JS: light/dark themes, structured data and SEO, and a LinkedIn posts slider that syncs and deploys itself after each post. |
+| **[engineering-notes](https://github.com/hesham-gamal/engineering-notes)** | Practical notes on Angular, React, Node.js and AI interfaces — every LinkedIn post as a full article with visuals and sources, added automatically. |
+| **[web-portfolio](https://github.com/hesham-gamal/web-portfolio)** | 22 websites and web interfaces I designed and built, with live links. |
+| **[Sass_Mixins](https://github.com/hesham-gamal/Sass_Mixins)** | Dependency-free Sass mixins for breakpoints, flexbox, overlays and more — with a [live demo](https://hesham-gamal.github.io/Sass_Mixins/). |
 | **[Case studies](https://hesham-gamal.com/#case-studies)** | AI archive assistant (Riyadh Economic Forum), Social Development Bank, Riyad Bank, ZATCA, HRSD and IMSIU. |
 
 ### Latest posts on LinkedIn
