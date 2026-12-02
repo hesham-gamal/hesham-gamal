@@ -35,7 +35,7 @@ Most of my work is for clients and lives in private repositories — case studie
 | | |
 |---|---|
 | **[hesham-gamal.com](https://github.com/hesham-gamal/hesham-gamal.com)** | My portfolio — hand-built HTML, CSS and vanilla JS: light/dark themes, structured data and SEO, and a LinkedIn posts slider that syncs and deploys itself after each post. |
-| **[engineering-notes](https://github.com/hesham-gamal/engineering-notes)** | Practical notes on Angular, React, Node.js and AI interfaces — every LinkedIn post as a full article with visuals and sources, added automatically. |
+| **[engineering-notes](https://github.com/hesham-gamal/engineering-notes)** | Practical notes on Angular, React, Node.js and AI interfaces — every LinkedIn article with visuals and sources, plus a daily [Quick Bytes](https://github.com/hesham-gamal/engineering-notes/tree/main/quick-bytes) gallery of visual tips, added automatically. |
 | **[web-portfolio](https://github.com/hesham-gamal/web-portfolio)** | 22 websites and web interfaces I designed and built, with live links. |
 | **[Sass_Mixins](https://github.com/hesham-gamal/Sass_Mixins)** | Dependency-free Sass mixins for breakpoints, flexbox, overlays and more — with a [live demo](https://hesham-gamal.github.io/Sass_Mixins/). |
 | **[Case studies](https://hesham-gamal.com/#case-studies)** | AI archive assistant (Riyadh Economic Forum), Social Development Bank, Riyad Bank, ZATCA, HRSD and IMSIU. |
@@ -48,6 +48,14 @@ Most of my work is for clients and lives in private repositories — case studie
 - [Frontend architecture for multi-role platforms](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-11-30-multi-role-architecture/README.md) — Nov 30, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533093296622018560/)
 - [Angular v22: three APIs now production-ready](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-11-29-angular-v22/README.md) — Nov 29, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7532754220786188288/)
 <!-- linkedin-posts:end -->
+
+### Quick Bytes
+
+One idea, one picture — a short visual tip on Angular, React, Node.js or AI, every morning.
+
+<!-- quick-bytes:start -->
+_A new visual tip every morning — starting soon._
+<!-- quick-bytes:end -->
 
 ### Connect
 
