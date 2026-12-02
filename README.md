@@ -7,7 +7,7 @@
 
 ### Hi, I'm Hesham
 
-Senior Software Engineer with 10+ years building large-scale, production web applications with **Angular**, **React** and **Node.js** — national digital services for Saudi government, banking and higher-education organizations, plus AI-powered products.
+Senior Software Engineer with 8+ years building large-scale, production web applications with **Angular**, **React** and **Node.js** — national digital services for Saudi government, banking and higher-education organizations, plus AI-powered products.
 
 - **National digital services** — e-services for the Social Development Bank, HRSD (Masar), Riyad Bank, ZATCA and Imam Mohammad Ibn Saud Islamic University
 - **AI in production** — built the React.js and Node.js layers of an AI-powered archive assistant for the Riyadh Economic Forum (RAG, source-cited answers in Arabic and English, SSO)
