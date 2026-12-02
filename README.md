@@ -43,7 +43,7 @@ Most of my work is for clients and lives in private repositories — case studie
 ### Latest posts on LinkedIn
 
 <!-- linkedin-posts:start -->
-- [Five things to get right in any LLM chat interface](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-02-streaming-ai-chat/README.md) — Dec 2, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533817282691530752/)
+- [Five things to get right in any LLM chat interface](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-02-streaming-ai-chat/README.md) — Dec 2, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533829811685793792/)
 - [Signal Forms in practice](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-01-signal-forms-in-practice/README.md) — Dec 1, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533454917303177218/)
 - [Frontend architecture for multi-role platforms](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-11-30-multi-role-architecture/README.md) — Nov 30, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533093296622018560/)
 - [Angular v22: three APIs now production-ready](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-11-29-angular-v22/README.md) — Nov 29, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7532754220786188288/)
