@@ -54,7 +54,13 @@ Most of my work is for clients and lives in private repositories — case studie
 One idea, one picture — a short visual tip on Angular, React, Node.js or AI, every morning. Also as [YouTube Shorts](https://www.youtube.com/@hesham-gamal/shorts).
 
 <!-- quick-bytes:start -->
-_A new visual tip every morning — starting soon._
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/01-add-a-server/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/01-add-a-server/image.jpg" alt="Quick Byte #01: Slow system? Add a server?" width="170"></a><br><sub><b>#01</b> Slow system? Add a server?</sub></td>
+</tr>
+</table>
+
+[All Quick Bytes →](https://github.com/hesham-gamal/engineering-notes/tree/main/quick-bytes)
 <!-- quick-bytes:end -->
 
 ### Connect
