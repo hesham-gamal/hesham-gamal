@@ -57,6 +57,7 @@ One idea, one picture — a short visual tip on Angular, React, Node.js or AI, e
 <!-- quick-bytes:start -->
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/03-rendering-strategies/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/03-rendering-strategies/image.jpg" alt="Quick Byte #03: Where does the HTML get built?" width="170"></a><br><sub><b>#03</b> Where does the HTML get built?</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/02-api-styles/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/02-api-styles/image.jpg" alt="Quick Byte #02: Which API style fits?" width="170"></a><br><sub><b>#02</b> Which API style fits?</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/01-add-a-server/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/01-add-a-server/image.jpg" alt="Quick Byte #01: Slow system? Add a server?" width="170"></a><br><sub><b>#01</b> Slow system? Add a server?</sub></td>
 </tr>
