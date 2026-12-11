@@ -57,10 +57,10 @@ One idea, one picture — a short visual tip on Angular, React, Node.js or AI, e
 <!-- quick-bytes:start -->
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/09-sessions-jwt-oauth/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/09-sessions-jwt-oauth/image.jpg" alt="Quick Byte #09: Sessions, JWT or OAuth?" width="170"></a><br><sub><b>#09</b> Sessions, JWT or OAuth?</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/07-workers-cluster-child/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/07-workers-cluster-child/image.jpg" alt="Quick Byte #07: Workers, cluster or child process?" width="170"></a><br><sub><b>#07</b> Workers, cluster or child process?</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/06-prompting-rag-finetuning/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/06-prompting-rag-finetuning/image.jpg" alt="Quick Byte #06: Prompting, RAG or fine-tuning?" width="170"></a><br><sub><b>#06</b> Prompting, RAG or fine-tuning?</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/05-usememo-usecallback-memo/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/05-usememo-usecallback-memo/image.jpg" alt="Quick Byte #05: useMemo, useCallback or memo?" width="170"></a><br><sub><b>#05</b> useMemo, useCallback or memo?</sub></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/04-signal-computed-effect/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/04-signal-computed-effect/image.jpg" alt="Quick Byte #04: signal, computed or effect?" width="170"></a><br><sub><b>#04</b> signal, computed or effect?</sub></td>
 </tr>
 </table>
 
