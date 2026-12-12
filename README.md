@@ -52,7 +52,7 @@ Most of my work is for clients and lives in private repositories — case studie
 
 ### Quick Bytes
 
-One idea, one picture — a short visual tip on Angular, React, Node.js or AI, every morning on [LinkedIn](https://www.linkedin.com/in/hesham-gamal-883905427/) (and in Arabic on my [Facebook Page](https://www.facebook.com/heshamgamaldev)).
+One idea, one picture — a short visual tip on Angular, React, Node.js or AI, every morning on [LinkedIn](https://www.linkedin.com/in/hesham-gamal-883905427/).
 
 <!-- quick-bytes:start -->
 <table>
@@ -72,5 +72,4 @@ One idea, one picture — a short visual tip on Angular, React, Node.js or AI, e
 [![Website](https://img.shields.io/badge/hesham--gamal.com-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://hesham-gamal.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hesham-gamal-883905427/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@hesham-gamal)
-[![Facebook Page](https://img.shields.io/badge/Facebook_Page-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/heshamgamaldev)
 [![Email](https://img.shields.io/badge/Email-hesham.gamal23192%40gmail.com-0b1324?style=flat-square&logo=gmail&logoColor=white)](mailto:hesham.gamal23192@gmail.com)
