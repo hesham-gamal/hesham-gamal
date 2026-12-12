@@ -43,11 +43,11 @@ Most of my work is for clients and lives in private repositories — case studie
 ### Latest posts on LinkedIn
 
 <!-- linkedin-posts:start -->
+- [Promote YouTube video 01 (01 - 5 Things to Get Right in Any LLM Chat Interface)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-12-yt01-5-things-to-get-right-in-any-llm-chat-in/README.md) — Dec 12, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537531733903286272/)
 - [httpResource vs HttpClient + RxJS](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-12-httpresource-vs-httpclient/README.md) — Dec 12, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537426042135937024/)
 - [Role-based access in the UI](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-09-rbac-in-the-ui/README.md) — Dec 9, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7536338897903976448/)
 - [I started a YouTube channel](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-04-yt01-channel-launch/README.md) — Dec 4, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7534517553604366336/)
 - [Building for Arabic & English #1](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-03-arabic-english-rtl-1/README.md) — Dec 3, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7534256704780214272/)
-- [Five things to get right in any LLM chat interface](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-02-streaming-ai-chat/README.md) — Dec 2, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533829811685793792/)
 <!-- linkedin-posts:end -->
 
 ### Quick Bytes
