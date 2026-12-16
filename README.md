@@ -43,11 +43,11 @@ Most of my work is for clients and lives in private repositories — case studie
 ### Latest posts on LinkedIn
 
 <!-- linkedin-posts:start -->
+- [Promote YouTube video 18 (18 - XSS, CSRF and CORS)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-16-yt18-xss-csrf-and-cors/README.md) — Dec 16, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538981302264446976/)
 - [SSO with Active Directory in an SPA](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-16-sso-spa-flow/README.md) — Dec 16, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538875606386593792/)
 - [Promote YouTube video 17 (17 - Design Systems That Scale)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-15-yt17-design-systems-that-scale/README.md) — Dec 15, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538618919541149696/)
 - [Promote YouTube video 16 (16 - Shipping an LLM Feature)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-14-yt16-shipping-an-llm-feature/README.md) — Dec 14, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538256519411257347/)
 - [Promote YouTube video 02 (02 - Frontend Architecture for Multi-Role Platforms)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-13-yt02-frontend-architecture-for-multi-role-pla/README.md) — Dec 13, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537894134427095041/)
-- [Promote YouTube video 01 (01 - 5 Things to Get Right in Any LLM Chat Interface)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-12-yt01-5-things-to-get-right-in-any-llm-chat-in/README.md) — Dec 12, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537531733903286272/)
 <!-- linkedin-posts:end -->
 
 ### Quick Bytes
