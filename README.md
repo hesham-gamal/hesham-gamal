@@ -43,11 +43,11 @@ Most of my work is for clients and lives in private repositories — case studie
 ### Latest posts on LinkedIn
 
 <!-- linkedin-posts:start -->
+- [Where RxJS still wins in a signals world](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-19-where-rxjs-still-wins/README.md) — Dec 19, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539964287549632512/)
 - [Promote YouTube video 20 (20 - TypeScript Patterns for Safer APIs)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-18-yt20-typescript-patterns-for-safer-apis/README.md) — Dec 18, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539706061700767746/)
 - [Promote YouTube video 19 (19 - Make a Slow Web App Fast)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-17-yt19-make-a-slow-web-app-fast/README.md) — Dec 17, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539343686711689216/)
 - [Promote YouTube video 18 (18 - XSS, CSRF and CORS)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-16-yt18-xss-csrf-and-cors/README.md) — Dec 16, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538981302264446976/)
 - [SSO with Active Directory in an SPA](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-16-sso-spa-flow/README.md) — Dec 16, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538875606386593792/)
-- [Promote YouTube video 17 (17 - Design Systems That Scale)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-15-yt17-design-systems-that-scale/README.md) — Dec 15, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538618919541149696/)
 <!-- linkedin-posts:end -->
 
 ### Quick Bytes
