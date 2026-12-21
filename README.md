@@ -43,11 +43,11 @@ Most of my work is for clients and lives in private repositories — case studie
 ### Latest posts on LinkedIn
 
 <!-- linkedin-posts:start -->
+- [Promote YouTube video 05 (05 - RAG Explained for Frontend Engineers)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-21-yt05-rag-explained-for-frontend-engineers/README.md) — Dec 21, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540793226107179008/)
 - [Promote YouTube video 04 (04 - Prompt Injection)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-20-yt04-prompt-injection/README.md) — Dec 20, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540430847590449153/)
 - [Promote YouTube video 03 (03 - Angular Signal Forms)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-19-yt03-angular-signal-forms/README.md) — Dec 19, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540108167108534272/)
 - [Where RxJS still wins in a signals world](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-19-where-rxjs-still-wins/README.md) — Dec 19, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539964287549632512/)
 - [Promote YouTube video 20 (20 - TypeScript Patterns for Safer APIs)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-18-yt20-typescript-patterns-for-safer-apis/README.md) — Dec 18, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539706061700767746/)
-- [Promote YouTube video 19 (19 - Make a Slow Web App Fast)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-17-yt19-make-a-slow-web-app-fast/README.md) — Dec 17, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539343686711689216/)
 <!-- linkedin-posts:end -->
 
 ### Quick Bytes
