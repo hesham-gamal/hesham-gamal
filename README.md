@@ -43,11 +43,11 @@ Most of my work is for clients and lives in private repositories — case studie
 ### Latest posts on LinkedIn
 
 <!-- linkedin-posts:start -->
+- [Promote YouTube video 07 (07 - Backend-for-Frontend)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-23-yt07-backend-for-frontend/README.md) — Dec 23, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7541518019991252992/)
 - [Promote YouTube video 06 (06 - Single Sign-On in a SPA)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-22-yt06-single-sign-on-in-a-spa/README.md) — Dec 22, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7541155631576162306/)
 - [RAG explained for frontend engineers](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-22-rag-for-frontend-engineers/README.md) — Dec 22, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541049931877355520/)
 - [Promote YouTube video 05 (05 - RAG Explained for Frontend Engineers)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-21-yt05-rag-explained-for-frontend-engineers/README.md) — Dec 21, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540793226107179008/)
 - [Promote YouTube video 04 (04 - Prompt Injection)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-20-yt04-prompt-injection/README.md) — Dec 20, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540430847590449153/)
-- [Promote YouTube video 03 (03 - Angular Signal Forms)](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-19-yt03-angular-signal-forms/README.md) — Dec 19, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540108167108534272/)
 <!-- linkedin-posts:end -->
 
 ### Quick Bytes
