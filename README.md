@@ -57,10 +57,10 @@ One idea, one picture — a short visual tip on Angular, React, Node.js or AI, e
 <!-- quick-bytes:start -->
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/18-commonjs-esm/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/18-commonjs-esm/image.jpg" alt="Quick Byte #18: CommonJS or ES Modules?" width="170"></a><br><sub><b>#18</b> CommonJS or ES Modules?</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/17-monolith-microservices/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/17-monolith-microservices/image.jpg" alt="Quick Byte #17: Monolith or microservices?" width="170"></a><br><sub><b>#17</b> Monolith or microservices?</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/16-react-effects/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/16-react-effects/image.jpg" alt="Quick Byte #16: Effect, layout effect or neither?" width="170"></a><br><sub><b>#16</b> Effect, layout effect or neither?</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/15-tool-calling/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/15-tool-calling/image.jpg" alt="Quick Byte #15: How tool calling works" width="170"></a><br><sub><b>#15</b> How tool calling works</sub></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/14-angular-control-flow/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/14-angular-control-flow/image.jpg" alt="Quick Byte #14: @if, @for, @switch and @let" width="170"></a><br><sub><b>#14</b> @if, @for, @switch and @let</sub></td>
 </tr>
 </table>
 
