@@ -43,11 +43,11 @@ Most of my work is for clients and lives in private repositories — case studie
 ### Latest posts on LinkedIn
 
 <!-- linkedin-posts:start -->
+- [Video: Zoneless Angular Explained](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-26-yt10-zoneless-angular-explained/README.md) — Dec 26, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7542660715170385920/)
 - [switchMap, mergeMap, concatMap, exhaustMap by UI scenario](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-26-rxjs-flattening-operators/README.md) — Dec 26, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542520133202747392/)
 - [Video: Arabic & English Interfaces](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-25-yt09-arabic-english-interfaces/README.md) — Dec 25, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7542293982689648642/)
 - [Video: Streaming LLM Answers to the Browser](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-24-yt08-streaming-llm-answers-to-the-browser/README.md) — Dec 24, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7541880411799482368/)
 - [Video: Backend-for-Frontend](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-23-yt07-backend-for-frontend/README.md) — Dec 23, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7541518019991252992/)
-- [Video: Single Sign-On in a SPA](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-22-yt06-single-sign-on-in-a-spa/README.md) — Dec 22, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7541155631576162306/)
 <!-- linkedin-posts:end -->
 
 ### Quick Bytes
