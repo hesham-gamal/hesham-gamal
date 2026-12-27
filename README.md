@@ -57,10 +57,10 @@ One idea, one picture — a short visual tip on Angular, React, Node.js or AI, e
 <!-- quick-bytes:start -->
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/20-embeddings/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/20-embeddings/image.jpg" alt="Quick Byte #20: Embeddings in four cards" width="170"></a><br><sub><b>#20</b> Embeddings in four cards</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/19-browser-storage/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/19-browser-storage/image.jpg" alt="Quick Byte #19: Where should the browser keep it?" width="170"></a><br><sub><b>#19</b> Where should the browser keep it?</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/18-commonjs-esm/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/18-commonjs-esm/image.jpg" alt="Quick Byte #18: CommonJS or ES Modules?" width="170"></a><br><sub><b>#18</b> CommonJS or ES Modules?</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/17-monolith-microservices/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/17-monolith-microservices/image.jpg" alt="Quick Byte #17: Monolith or microservices?" width="170"></a><br><sub><b>#17</b> Monolith or microservices?</sub></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/16-react-effects/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/16-react-effects/image.jpg" alt="Quick Byte #16: Effect, layout effect or neither?" width="170"></a><br><sub><b>#16</b> Effect, layout effect or neither?</sub></td>
 </tr>
 </table>
 
