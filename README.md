@@ -43,11 +43,11 @@ Most of my work is for clients and lives in private repositories — case studie
 ### Latest posts on LinkedIn
 
 <!-- linkedin-posts:start -->
+- [Delivering for Saudi clients on-site through partner companies](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-29-on-site-through-partners/README.md) — Dec 29, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543586642926755840/)
+- [Video: You Might Not Need an Effect](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-28-yt12-you-might-not-need-an-effect/README.md) — Dec 28, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543329952230723584/)
 - [Video: Angular Signals vs RxJS](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-27-yt11-angular-signals-vs-rxjs/README.md) — Dec 27, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7542967557448802304/)
 - [Video: Zoneless Angular Explained](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-26-yt10-zoneless-angular-explained/README.md) — Dec 26, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7542660715170385920/)
 - [switchMap, mergeMap, concatMap, exhaustMap by UI scenario](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-26-rxjs-flattening-operators/README.md) — Dec 26, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542520133202747392/)
-- [Video: Arabic & English Interfaces](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-25-yt09-arabic-english-interfaces/README.md) — Dec 25, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7542293982689648642/)
-- [Video: Streaming LLM Answers to the Browser](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-24-yt08-streaming-llm-answers-to-the-browser/README.md) — Dec 24, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7541880411799482368/)
 <!-- linkedin-posts:end -->
 
 ### Quick Bytes
