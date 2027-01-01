@@ -43,11 +43,11 @@ Most of my work is for clients and lives in private repositories — case studie
 ### Latest posts on LinkedIn
 
 <!-- linkedin-posts:start -->
+- [Citation UI patterns for AI answers](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2027-01-01-citation-ui-patterns/README.md) — Jan 1, 2027 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544673797736407040/)
+- [Video: Caching Explained](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-31-yt15-caching-explained/README.md) — Dec 31, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544417139479453696/)
 - [Video: REST API Design](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-30-yt14-rest-api-design/README.md) — Dec 30, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544054724996546560/)
 - [Video: The Node.js Event Loop](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-29-yt13-the-node-js-event-loop/README.md) — Dec 29, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543692340989693952/)
 - [Delivering for Saudi clients on-site through partner companies](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-29-on-site-through-partners/README.md) — Dec 29, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543586642926755840/)
-- [Video: You Might Not Need an Effect](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-28-yt12-you-might-not-need-an-effect/README.md) — Dec 28, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543329952230723584/)
-- [Video: Angular Signals vs RxJS](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-27-yt11-angular-signals-vs-rxjs/README.md) — Dec 27, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7542967557448802304/)
 <!-- linkedin-posts:end -->
 
 ### Quick Bytes
