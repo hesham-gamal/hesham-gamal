@@ -57,10 +57,10 @@ One idea, one picture — a short visual tip on Angular, React, Node.js or AI, e
 <!-- quick-bytes:start -->
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/24-where-state-lives/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/24-where-state-lives/image.jpg" alt="Quick Byte #24: Where should this state live?" width="170"></a><br><sub><b>#24</b> Where should this state live?</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/23-graceful-shutdown/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/23-graceful-shutdown/image.jpg" alt="Quick Byte #23: Graceful shutdown in Node.js" width="170"></a><br><sub><b>#23</b> Graceful shutdown in Node.js</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/22-safe-retries/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/22-safe-retries/image.jpg" alt="Quick Byte #22: Making calls safe to retry" width="170"></a><br><sub><b>#22</b> Making calls safe to retry</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/21-input-model-output/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/21-input-model-output/image.jpg" alt="Quick Byte #21: input(), model() or output()?" width="170"></a><br><sub><b>#21</b> input(), model() or output()?</sub></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/hesham-gamal/engineering-notes/blob/main/quick-bytes/20-embeddings/README.md"><img src="https://raw.githubusercontent.com/hesham-gamal/engineering-notes/main/quick-bytes/20-embeddings/image.jpg" alt="Quick Byte #20: Embeddings in four cards" width="170"></a><br><sub><b>#20</b> Embeddings in four cards</sub></td>
 </tr>
 </table>
 
