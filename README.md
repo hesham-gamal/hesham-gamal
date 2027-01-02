@@ -43,11 +43,11 @@ Most of my work is for clients and lives in private repositories — case studie
 ### Latest posts on LinkedIn
 
 <!-- linkedin-posts:start -->
+- [Video: Why 401 - The JWT Journey](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2027-01-02-yt40-why-401-jwt-journey/README.md) — Jan 2, 2027 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7545149439410085889/)
 - [Video: 5 API Security Mistakes](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2027-01-01-yt41-5-api-security-mistakes/README.md) — Jan 1, 2027 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544828372401676289/)
 - [Citation UI patterns for AI answers](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2027-01-01-citation-ui-patterns/README.md) — Jan 1, 2027 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544673797736407040/)
 - [Video: Caching Explained](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-31-yt15-caching-explained/README.md) — Dec 31, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544417139479453696/)
 - [Video: REST API Design](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-30-yt14-rest-api-design/README.md) — Dec 30, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544054724996546560/)
-- [Video: The Node.js Event Loop](https://github.com/hesham-gamal/engineering-notes/blob/main/notes/2026-12-29-yt13-the-node-js-event-loop/README.md) — Dec 29, 2026 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543692340989693952/)
 <!-- linkedin-posts:end -->
 
 ### Quick Bytes
